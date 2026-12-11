@@ -4,8 +4,8 @@ metadata:
   name: multi-container
 spec:
   containers:
-    - name: nginix
-      image: nginx;1.26
+    - name: nginx
+      image: nginx:1.26
       ports:
       - containerPort: 80
     - name: almalinux
