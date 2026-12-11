@@ -3,7 +3,7 @@ kind: Service
 metadata:
   name: service-lb-robo
 spec:
-  type: LoadBalencer
+  type: LoadBalancer
   selector:
     project: roboshop
     environment: dev
@@ -23,8 +23,8 @@ metadata:
     environment: dev
     version: v1 
 spec:
-  conatiners:
+  containers:
     - name: nginx
       image: nginx:1.26
       ports:
-        - conatainerport: 80             
+        - containerport: 80             
