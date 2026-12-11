@@ -7,9 +7,9 @@ metadata:
     environment: dev
     project: roboshop
     tire: roboshop
-  spec:
-    containers:
+spec:
+  containers:
     - name: nginx
       image: nginx:1.26
       ports:
-      - containerPort: 80
+        - containerPort: 80
