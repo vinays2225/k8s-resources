@@ -17,8 +17,8 @@ spec:
       - containerPort: 80
       env:
       - name: USER_NAME
-        value: roboshop
+        value: "roboshop"
       - name: CART_URL
         value: "cart"
       - name: CART_PORT
-        value: 8080    
+        value: "8080"    
