@@ -11,12 +11,12 @@ spec:
     environment: dev
   ports:
     - containerPort: 80
-      protocal: TCP
+      protocol: TCP
       targetPort: 80  
 ---
 apiVersion: v1
 kind: pod
-metada: 
+metadata: 
   name: frontend
   labels:
     project: roboshop
