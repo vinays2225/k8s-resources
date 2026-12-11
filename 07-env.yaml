@@ -1,0 +1,24 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: env-demo
+  labels:
+    project: roboshop
+    env: dev
+    tire: db
+  annotations:
+    environemt: development
+    github-url: https://github.io/roboshop
+spec:
+  conatiners:
+  - name: nginx
+    image: nginx:1.26
+    ports:
+    - conatinerPoer: 80
+    env:
+    - name: USER_NAME
+      value: roboshop
+    - name: CART_URL
+      value: "cart"
+    - name: CART_PORT
+      value: 8080    

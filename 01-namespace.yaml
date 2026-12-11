@@ -1,0 +1,9 @@
+apiVersion: v1 # core version
+kind: Namespace
+metadata:
+  name: roboshop
+  labels:
+    environment: dev
+    project: roboshop
+    tire: roboshop
+

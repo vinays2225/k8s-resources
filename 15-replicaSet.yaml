@@ -1,0 +1,25 @@
+apiVersion: app/v1
+kind: ReplicaSet
+metadata:
+  name: rs-demo
+  labels:
+    project: roboshop-v1
+    environment: dev
+    tier: db
+spec:
+  replicas: 4
+  selector:
+    matchLables:
+      project: roboshop-v1
+      environment: dev
+      tier: db 
+  template:
+    metadata:
+      labels:
+        project: roboshop-v1
+        environment: dev
+        tier: db
+    spec:
+      containers:
+      - name: nginx
+        image: nginx:1.26    

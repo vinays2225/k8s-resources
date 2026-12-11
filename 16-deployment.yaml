@@ -1,0 +1,23 @@
+apiVersion: app/v1
+kind: Deployment
+metadata:
+  name: deployement-demo
+  labels:
+    project: robo
+spec:
+  replicas: 3
+  selector:
+    matchlabels:
+      project: robo
+      purpose: deployment  
+  template:
+    metadat:
+      labels:
+        project: robo
+        purpose: deployment
+    spec:
+      conatiners:
+      - name: nginx
+        image: nginx:1.26
+        ports:
+        - containerPort: 80        

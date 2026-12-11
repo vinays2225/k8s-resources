@@ -1,0 +1,32 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: nodeport-demo
+spec:
+  type: NodePort
+  selector:
+    project: roboshop
+    component: frontend
+    environemnt: dev
+    version: v1
+  ports:
+  - protocol: TCP
+    containerPort: 80
+    targetPort: 80
+    nodePort: 30007
+---
+apiVerion: v1
+kind: pod
+metadata:
+  name: nodeport-pod-nginx
+  labels:
+    project: roboshop
+    component: frontend
+    environemnt: dev
+    version: v1
+spec:
+  containers:
+  - nmae: nginx
+    image: nginx:1.26
+    ports:
+    - conatinerPort: 80    

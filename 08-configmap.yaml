@@ -1,0 +1,16 @@
+apiversion: v1
+kind: ConfigMap
+metadata:
+  name: configMap-demo
+  namespace: roboshop
+  labels:
+    project: roboshop
+    environemnt: dev
+data:
+  APP_ENV: "dev"
+  LOG_LEVEL: "info"
+# Multi-line configuration file stored under one key
+  config.ini: |
+    [server]
+    port = 8080
+    workers = 2
