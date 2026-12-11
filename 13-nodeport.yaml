@@ -10,10 +10,10 @@ spec:
     environemnt: dev
     version: v1
   ports:
-  - protocol: TCP
-    containerPort: 80
-    targetPort: 80
-    nodePort: 30007
+    - protocol: TCP
+      containerPort: 80
+      targetPort: 80
+      nodePort: 30007
 ---
 apiVerion: v1
 kind: pod
@@ -26,7 +26,7 @@ metadata:
     version: v1
 spec:
   containers:
-  - nmae: nginx
-    image: nginx:1.26
-    ports:
-    - conatinerPort: 80    
+    - nmae: nginx
+      image: nginx:1.26
+      ports:
+        - conatinerPort: 80    
