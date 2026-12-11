@@ -11,7 +11,7 @@ spec:
     version: v1
   ports:
     - protocol: TCP
-      containerPort: 80
+      port: 80
       targetPort: 80
       nodePort: 30007
 ---

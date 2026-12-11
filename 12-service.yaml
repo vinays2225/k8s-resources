@@ -10,7 +10,7 @@ spec:
     version: v1
     environment: dev
   ports:
-    - containerPort: 80
+    - port: 80
       protocol: TCP
       targetPort: 80  
 ---
