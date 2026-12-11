@@ -11,5 +11,5 @@ spec:
         - containerPort: 80
       envFrom:
         - configMapRef:
-            name: configMap-demo
+            name: configMap_demo
 
