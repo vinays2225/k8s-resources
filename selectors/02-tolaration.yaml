@@ -1,0 +1,20 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: tolaration
+s  labels:
+    env: test
+spec:
+  containers:
+  - name: nginx
+    image: nginx
+    imagePullPolicy: IfNotPresent
+  tolerations:
+  - key: "gpu"
+    operator: "Equals"
+    value: "true"
+    effect: "NoSchedule"
+  nodePort:
+    workloads: gpu
+ # if we give nodeport and tolerations it will go 100% matched node.
+ # if we give only toleratios not sure/garenty that is going matched node.   
