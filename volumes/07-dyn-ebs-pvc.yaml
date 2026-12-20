@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: mongodb
+  namespace: roboshop
+spec:
+  accessModes:
+    - ReadWriteOnce
+  storageClassName: robo-ebs-sc
+  resources:
+    requests:
+      storage: 2Gi
+      
+# we use 05-ebs-pod.yaml for static and dynamic provision       
