@@ -18,7 +18,7 @@ spec:
           memory: 256Mi
       volumeMounts:
         - mountPath: /var/logs/nginx
-          name: emptyVol-nginx  
+          name: emptyvol-nginx  
     - name: almalinux
       image: almalinux:9
       command: ["sleep", "10000"]
@@ -30,9 +30,9 @@ spec:
           cpu: 200m
           memory: 256Mi
       volumeMounts:
-        - name: emptyVol-nginx
+        - name: emptyvol-nginx
           mountPath: /mnt/nginx-log    
   volumes:
-    - name: emptyVol-nginx
+    - name: emptyvol-nginx
       emptyDir:
         sizeLimit: 10Mi
