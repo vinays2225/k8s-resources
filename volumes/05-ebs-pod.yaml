@@ -6,11 +6,18 @@ spec:
   containers:
   - name: mongodb
     image: vnreddy1234/mongodb:1.0.0
+    resources:
+      requests:
+        cpu: "100m"
+        memory: "128Mi"
+      limits:
+        cpu: "500m"
+        memory: "512Mi"
     volumeMounts:
     - name: persistent-storage
       mountPath: /data
-  nodeSelector:
-    topology.kubernetes.io/zone: us-east-1b    
+  # nodeSelector:
+  #   topology.kubernetes.io/zone: us-east-1b    
   volumes:
   - name: persistent-storage
     persistentVolumeClaim:
