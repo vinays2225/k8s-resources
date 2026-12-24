@@ -21,4 +21,4 @@ spec:
   volumes:
   - name: persistent-storage
     persistentVolumeClaim:
-      claimName: mongodb
+      claimName: efs-static
