@@ -8,6 +8,13 @@ spec:
       image: rockylinux:8
       command: ["/bin/sh"]
       args: ["-c", "while true; do echo $(date -u) >> /data/out; sleep 5; done"]
+      resources:
+        requests:
+          cpu: "100m"
+          memory: "128Mi"
+        limits:
+          cpu: "500m"
+          memory: "256Mi"
       volumeMounts:
         - name: persistent-storage
           mountPath: /data
