@@ -16,4 +16,4 @@ spec:
           cpu: 500m
           memory: 256Mi
   nodeSelector:
-    project: roboshop
+    project: aws
