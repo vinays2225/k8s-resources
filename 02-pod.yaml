@@ -6,7 +6,7 @@ metadata:
   labels:
     environment: dev
     project: roboshop
-    tire: roboshop
+    tier: roboshop
 spec:
   containers:
     - name: nginx

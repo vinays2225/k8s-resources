@@ -5,5 +5,5 @@ metadata:
   labels:
     environment: dev
     project: roboshop
-    tire: roboshop
+    tier: roboshop
 

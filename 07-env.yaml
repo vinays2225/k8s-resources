@@ -5,7 +5,7 @@ metadata:
   labels:
     project: roboshop
     env: dev
-    tire: db
+    tier: db
   annotations:
     environemt: development
     github-url: https://github.io/roboshop

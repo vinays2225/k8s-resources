@@ -4,7 +4,7 @@ metadata:
   name: annotation-demo
   labels:
     project: roboshop
-    tire: frontend
+    tier: frontend
   annotations:
     description: "Frontend web server"
     owner-email: "devops@example.com"

@@ -6,7 +6,7 @@ spec:
   selector:
     project: roboshop
     component: frontend
-    tire: frontend
+    tier: frontend
     version: v1
     environment: dev
   ports:
@@ -21,7 +21,7 @@ metadata:
   labels:
     project: roboshop
     component: frontend
-    tire: frontend
+    tier: frontend
     version: v1
     environment: dev
 spec:
