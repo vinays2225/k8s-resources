@@ -18,7 +18,7 @@ spec:
         memory: 256Mi
   tolerations:
   - key: "gpu"
-    operator: "Equals"
+    operator: "Equal"
     value: "true"
     effect: "NoSchedule"
   # nodePort:
