@@ -21,7 +21,7 @@ spec:
     operator: "Equal"
     value: "true"
     effect: "NoSchedule"
-  # nodePort:
-  #   workloads: gpu
+  nodeSelector:
+    workloads: gpu
  # if we give nodeport and tolerations it will go 100% matched node.
  # if we give only toleratios not sure/garenty that is going matched node.   
