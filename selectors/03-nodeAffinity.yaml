@@ -17,4 +17,11 @@ spec:
   - name: nginx
     image: nginx
     imagePullPolicy: IfNotPresent
+    resources:
+      requests:
+        cpu: 100m
+        memory: 128Mi
+      limits:
+        cpu: 200m
+        memory: 256Mi
     # hard rule: if values not match the pod will go in pending state. 

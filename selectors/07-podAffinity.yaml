@@ -25,6 +25,13 @@ spec:
       containers:
       - name: redis-server
         image: redis:3.2-alpine
+        resources:
+          requests:
+            cpu: 100m
+            memory: 128Mi
+          limits:
+            cpu: 500m
+            memory: 256Mi
 ---
 apiVersion: apps/v1
 kind: Deployment
@@ -62,3 +69,10 @@ spec:
       containers:
       - name: web-app
         image: nginx:1.16-alpine
+        resources:
+          requests:
+            cpu: 100m
+            memory: 128Mi
+          limits:
+            cpu: 500m
+            memory: 256Mi
