@@ -12,7 +12,7 @@ spec:
           - key: topology.kubernetes.io/zone
             operator: In
             values:
-            - us-east-1b
+            - us-east-1a
       - weight: 20
         preference:
           matchExpressions:
