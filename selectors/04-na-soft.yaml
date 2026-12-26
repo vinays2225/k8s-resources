@@ -13,19 +13,7 @@ spec:
             operator: In
             values:
             - us-east-1a
-            - us-east-1b   
-      - weight: 2
-        preference:
-          matchExpressions:
-          - key: topology.kubernetes.io/zone
-            operator: In
-            values:
-            - us-east-1a
-            - us-east-1b   
-          - key: project
-            operator: In
-            values:
-            - roboshop               
+            - us-east-1b                
   containers:
   - name: nginx
     image: nginx
