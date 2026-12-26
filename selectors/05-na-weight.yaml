@@ -17,7 +17,7 @@ spec:
             operator: In
             values:
             - us-east-1a
-      - weight: 1
+      - weight: 10
         preference:
           matchExpressions:
           # - key: project
@@ -34,8 +34,8 @@ spec:
           - key: topology.kubernetes.io/zone
             operator: In # OR condition
             values:
-            - us-east-1d
-            - us-east-1c
+            - us-east-1a
+            - us-east-1b
   containers:
   - name: nginx
     image: nginx:1.26
