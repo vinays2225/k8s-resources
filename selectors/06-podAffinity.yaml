@@ -13,10 +13,17 @@ spec:
             operator: In
             values:
             - roboshop
+          # - key: topology.kubernetes.io/zone
+          #   operator: In
+          #   values:
+          #   - us-east-1b
+      - weight: 1
+        preference:
+          matchExpressions:
           - key: topology.kubernetes.io/zone
             operator: In
             values:
-            - us-east-1b
+            - us-east-1b    
       - weight: 10
         preference:
           matchExpressions:
